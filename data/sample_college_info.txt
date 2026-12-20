@@ -1,0 +1,42 @@
+SAMPLE INSTITUTE OF TECHNOLOGY - COLLEGE INFORMATION GUIDE
+(This is sample data for demonstration. Replace it with your own college PDFs from the Knowledge Base page.)
+
+ABOUT THE COLLEGE
+Sample Institute of Technology was established in 2005 and is affiliated to a state technical university. The campus is spread over 25 acres and has smart classrooms, computer labs, a central library, a sports complex and a cafeteria. The college offers undergraduate and postgraduate programs in computer applications, management and engineering.
+
+COURSES OFFERED
+Undergraduate: BCA (3 years), BBA (3 years), BTECH in Computer Science and Engineering (4 years), BTECH in Electronics and Communication Engineering (4 years).
+Postgraduate: MCA (2 years), MBA (2 years).
+Seats: BCA 120, BBA 120, BTECH CSE 180, BTECH ECE 120, MCA 60, MBA 60.
+
+ADMISSION PROCESS
+Applications are accepted online on the college portal from 1 May to 30 June every year. Steps: 1) Register on the portal. 2) Fill the application form. 3) Upload documents. 4) Pay the application fee of Rs 500 online. 5) Appear for the entrance test or submit the merit score. 6) Attend counselling. 7) Pay the first year fee to confirm the seat.
+Documents required: 10th and 12th mark sheets, graduation mark sheet for MCA and MBA, transfer certificate, character certificate, Aadhaar card, four passport size photographs and the category certificate if applicable.
+Eligibility: BCA and BBA need 12th pass with at least 50 percent marks. BTECH needs 12th with Physics, Chemistry and Mathematics and at least 60 percent marks. MCA needs a bachelor degree with Mathematics at 10+2 or graduation level and at least 50 percent marks. MBA needs a bachelor degree with at least 50 percent marks and a valid management entrance score.
+
+FEE STRUCTURE (PER YEAR)
+BCA: tuition Rs 55,000 and exam fee Rs 3,000.
+BBA: tuition Rs 60,000 and exam fee Rs 3,000.
+BTECH CSE: tuition Rs 1,20,000 and exam fee Rs 5,000.
+BTECH ECE: tuition Rs 1,10,000 and exam fee Rs 5,000.
+MCA: tuition Rs 85,000 and exam fee Rs 4,000.
+MBA: tuition Rs 1,50,000 and exam fee Rs 4,000.
+Hostel fee is Rs 70,000 per year including mess. Bus facility costs Rs 18,000 per year. Fees can be paid in two installments: 60 percent at admission and 40 percent before the second semester begins. A one time refundable security deposit of Rs 10,000 is charged at admission.
+
+SCHOLARSHIPS
+Merit scholarship: students with 85 percent or above in the qualifying exam get a 25 percent tuition fee waiver. Students with 75 to 84 percent get a 10 percent waiver. Girl students get an additional 5 percent waiver. Government scholarships for SC, ST and OBC students are processed through the state scholarship portal and the college helpdesk assists with the forms.
+
+HOSTEL
+Separate hostels for boys and girls are available inside the campus with Wi-Fi, a mess, a laundry room and 24 hour security. Hostel in-time for students is 9 PM. Room allotment is done on a first come first served basis after fee payment.
+
+ATTENDANCE AND EXAMINATION RULES
+A minimum of 75 percent attendance is compulsory to appear in semester examinations. Students with attendance between 65 and 74 percent can appear only after paying a condonation fee of Rs 1,000 and submitting a valid reason. Each semester has two internal tests and one end semester exam. Internal assessment carries 30 percent weightage and the end semester exam carries 70 percent. Passing marks are 40 percent in each subject. Mobile phones are not allowed inside the examination hall.
+
+PLACEMENTS
+The Training and Placement Cell organizes campus drives every year. In the last placement season 480 students received offers. The highest package was 18 LPA and the average package was 4.5 LPA. Top recruiters include IT services companies, product startups and banks. The cell also conducts resume workshops, mock interviews and aptitude training from the fifth semester.
+
+LIBRARY AND LABS
+The central library has more than 30,000 books, e-journals and a digital section. Library timing is 8 AM to 8 PM on weekdays and 9 AM to 2 PM on Saturday. Computer labs have high speed internet and are open until 6 PM. A student can issue up to 4 books for 15 days. A late fine of Rs 2 per day per book is charged.
+
+COLLEGE TIMINGS AND CONTACT
+College timing is 9 AM to 4 PM from Monday to Saturday. The administrative office is open from 10 AM to 4 PM. Admission helpdesk phone: 0120-000-0000. Email: admissions@sample-institute.example. Address: Sample Institute of Technology, Sector 1, Sample City.

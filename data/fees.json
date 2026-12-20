@@ -1,0 +1,14 @@
+{
+  "_note": "SAMPLE DATA - apne college ke asli fees se badal lo",
+  "currency": "INR",
+  "hostel_per_year": 70000,
+  "bus_per_year": 18000,
+  "courses": {
+    "BCA": {"duration_years": 3, "tuition_per_year": 55000, "exam_fee_per_year": 3000},
+    "BBA": {"duration_years": 3, "tuition_per_year": 60000, "exam_fee_per_year": 3000},
+    "BTECH CSE": {"duration_years": 4, "tuition_per_year": 120000, "exam_fee_per_year": 5000},
+    "BTECH ECE": {"duration_years": 4, "tuition_per_year": 110000, "exam_fee_per_year": 5000},
+    "MCA": {"duration_years": 2, "tuition_per_year": 85000, "exam_fee_per_year": 4000},
+    "MBA": {"duration_years": 2, "tuition_per_year": 150000, "exam_fee_per_year": 4000}
+  }
+}
