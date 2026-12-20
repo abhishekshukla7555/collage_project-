@@ -82,3 +82,4 @@ User ──► Streamlit UI (app.py) ──► llm.py ──┬─ General mode 
 - **"API key nahi mili"**: `.env` file project folder mein honi chahiye aur key sahi honi chahiye.
 - **Error 401/402/429**: key galat hai, credits khatam hain ya free model ka limit lag gaya. Kuch der baad try karo ya `OPENROUTER_MODEL` badlo.
 - **Pehle se bana account/data reset karna ho**: app band karke `campusmind.db` file delete kar do.
+# collage_project-
